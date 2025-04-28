@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Resultado</title>
+</head>
+<body>
+<h1>Resultado</h1>
+<div th:if="${usuario != null}">
+  <p><strong>Nombre:</strong> <span th:text="${usuario.nombre}"></span></p>
+  <p><strong>Apellido:</strong> <span th:text="${usuario.apellido}"></span></p>
+</div>
+<div th:if="${usuario == null}">
+  <p>Usuario no encontrado.</p>
+</div>
+<a href="/">Volver</a>
+</body>
+</html>c

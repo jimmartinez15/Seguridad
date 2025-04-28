@@ -1,0 +1,12 @@
+1. Authentication General Guidelines: usar un id 0 usernames.
+2. implement proper password strngth controls: que no sea mas corto de 8 caracteres...
+3. Requerir nueva autenticación para funciones sensibles: se debe repetir el login al momento de 
+que el usuario quiera cambiar informacion confidencial
+4.Autenticación y mensajes de error: mensajes muy genericos, no dar tanta especificacion, si
+es posible solo un error generico
+5. Función de cambio de contraseña: verificar la contraseña actual, tiempo de sesion, mfa.
+6. implementar captcha de cloudfare o google
+
+
+no se logro el captcha (cloudfare) por lo que no pude continuar con los demas casos,
+aqui envié lo que deberia de funcionar para cloudfare

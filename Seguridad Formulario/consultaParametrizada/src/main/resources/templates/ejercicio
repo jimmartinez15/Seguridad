@@ -1,0 +1,5 @@
+Actividad: Crear un formulario web que haga una consulta a base de datos haciendo uso de consulta parametrizada, el formulario debe recibir un id de usuario y mostrar el nombre y apellido de dicho usuario en la base de datos
+
+Tener presente owasp sql injection prevention cheat sheet
+
+Se debe tener unos 5 registros en la base de datos
